@@ -747,7 +747,7 @@
         "name":  "Croatia",
         "name_it":  "Croazia",
         "slug":  "croazia",
-        "b2b_status":  "Obbligatorio dal 01/2026; e-reporting Peppol dal 01/2028 (legge approvata il 3/12/2026)",
+        "b2b_status":  "Obbligatorio dal 01/2026",
         "deployment":  "S/4HANA on-prem / ECC",
         "central_note":  "3499841",
         "central_title":  "EDP for Croatia: Implementation Overview",
