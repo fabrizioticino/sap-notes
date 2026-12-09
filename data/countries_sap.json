@@ -3767,7 +3767,7 @@
         "name":  "Slovakia",
         "name_it":  "Slovacchia",
         "slug":  "slovacchia",
-        "b2b_status":  "Obbligatorio dal 01/2027",
+        "b2b_status":  "Obbligatorio dal 01/2027 (senza sanzioni fino al 30/06/2027)",
         "deployment":  "S/4HANA on-prem / ECC",
         "central_note":  "3363939",
         "central_title":  "EDP for Slovakia: Implementation Overview",
