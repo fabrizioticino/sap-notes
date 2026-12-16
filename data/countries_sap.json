@@ -4202,10 +4202,10 @@
                           "title":  "Hungary: VAT Return 2026 structural changes and mandatory transition to eVAT (eAFA) - M2M from 01.01.2027 ANYK phase-out",
                           "url":  "https://me.sap.com/notes/3719669",
                           "num":  "3719669",
-                          "category":  "Nota soluzione (dichiarazione IVA eAFA/M2M - obbligatorio dal 1 gennaio 2027)"
+                          "category":  "Nota soluzione (dichiarazione IVA eAFA/M2M - obbligo graduale: 1/7/2027 maggiori contribuenti, 1/1/2028 tutti)"
                       }
                   ],
-        "sap_note_status":  "SAP supporta il passaggio a eAFA (eVAT) tramite la nota 3719669: modifica strutturale della dichiarazione IVA 2026 e obbligo M2M dal 1 gennaio 2027 (dismissione ANYK). Il componente e CA-GTF-CSC-EDO-HU. Verificare la versione SP per compatibilita con M2M eAFA v2.0 XSD (in produzione dal 3 agosto 2026). Le funzionalita KIBO real-time rimangono invariate.",
+        "sap_note_status":  "SAP supporta il passaggio a eAFA (eVAT) tramite la nota 3719669: modifica strutturale della dichiarazione IVA 2026 e passaggio obbligatorio a eAFA (dismissione ANYK); con la legge LXXX/2026 l obbligo parte il 1 luglio 2027 per i maggiori contribuenti e il 1 gennaio 2028 per tutti gli altri. Il componente e CA-GTF-CSC-EDO-HU. Verificare la versione SP per compatibilita con M2M eAFA v2.0 XSD (in produzione dal 3 agosto 2026). Le funzionalita KIBO real-time rimangono invariate.",
         "last_update":  "21 settembre 2026"
     },
     {
