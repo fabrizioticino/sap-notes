@@ -3457,7 +3457,7 @@
         "name":  "Germany",
         "name_it":  "Germania",
         "slug":  "germania",
-        "b2b_status":  "Ricezione obbligatoria dal 2025; invio 2027-2028",
+        "b2b_status":  "Ricezione obbligatoria dal 2025; invio 2027-2028 (BMF 3/12/2026: nessun rinvio)",
         "deployment":  "S/4HANA on-prem / ECC",
         "central_note":  "2690949",
         "central_title":  "Electronic Document Processing for Germany: Implementation Overview",
@@ -3667,7 +3667,7 @@
         "name":  "Spain",
         "name_it":  "Spagna",
         "slug":  "spagna",
-        "b2b_status":  "Obbligatorio dal 6/10/2027 (fatturato >8M EUR) e dal 6/10/2028 (tutte)",
+        "b2b_status":  "Obbligatorio dal 6/10/2027 (fatturato >8M EUR) e dal 6/10/2028 (tutte); VERI*FACTU dal 6/10/2028 (RDL 43/2026 convalidato il 22/12/2026)",
         "deployment":  "B2B: soluzione SAP non ancora rilasciata",
         "central_note":  "2940398 (SII) / 2735302 (B2G)",
         "central_title":  "EDP for Spain with SII / Public Entities: Implementation Overview",
@@ -4774,7 +4774,7 @@
         "name":  "Philippines",
         "name_it":  "Filippine",
         "slug":  "filippine",
-        "b2b_status":  "Obbligatorio entro il 30/04/2027 (contribuenti designati, EIS; rinviato dal 31/12/2026)",
+        "b2b_status":  "Obbligatorio entro il 30/04/2027 (contribuenti designati, EIS; RMC 123-2026, rinviato dal 31/12/2026)",
         "deployment":  "n/d",
         "central_note":  "-",
         "central_title":  "Nessuna soluzione SAP eDocument dedicata (cfr. Singapore 3591356) (verificato lug 2026)",
@@ -4787,7 +4787,7 @@
         "notes":  [
 
                   ],
-        "last_update":  "21 dicembre 2026"
+        "last_update":  "23 dicembre 2026"
     },
     {
         "name":  "Oman",
@@ -4806,7 +4806,7 @@
         "notes":  [
 
                   ],
-        "last_update":  "22 ottobre 2026"
+        "last_update":  "23 dicembre 2026"
     },
     {
         "name":  "Slovenia",
